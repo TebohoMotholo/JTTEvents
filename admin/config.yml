@@ -5,17 +5,33 @@ backend:
 media_folder: "images/uploads"
 public_folder: "/images/uploads"
 
+# This repo is public. Keep customer names and phone numbers out of it.
 collections:
-  - name: "bookings"
-    label: "Bookings"
-    folder: "content/bookings"
-    create: true
-    slug: "{{slug}}"
-    fields:
-      - { label: "Name", name: "name", widget: "string" }
-      - { label: "Phone", name: "phone", widget: "string" }
-      - { label: "Event Type", name: "event_type", widget: "select", options: ["event", "private"] }
-      - { label: "Date", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: "HH:mm" }
-      - { label: "Duration (hrs)", name: "duration", widget: "number", min: 1, max: 24 }
-      - { label: "Total", name: "total", widget: "number" }
-      - { label: "Notes", name: "body", widget: "markdown" }
+  - name: "site"
+    label: "Website"
+    files:
+      - name: "events"
+        label: "Upcoming events"
+        file: "content/events.json"
+        fields:
+          - name: "events"
+            label: "Events"
+            label_singular: "Event"
+            widget: "list"
+            summary: "{{fields.title}} {{fields.date}}"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Date (leave empty if not confirmed)", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false, default: "", required: false }
+              - { label: "Location", name: "location", widget: "string", required: false }
+              - { label: "Description", name: "description", widget: "text", required: false }
+      - name: "booked"
+        label: "Booked sound hire dates"
+        file: "content/booked-dates.json"
+        fields:
+          - name: "booked"
+            label: "Booked dates"
+            label_singular: "Booked date"
+            widget: "list"
+            summary: "{{fields.date}}"
+            fields:
+              - { label: "Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
