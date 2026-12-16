@@ -1,104 +1,122 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-ZA">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>JTT Events - Events & Pro Sound</title>
-
-  
-  <script src="https://cdn.tailwindcss.com"></script>
-  
-  <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JTT Events | Events and sound hire in Phuthaditjhaba</title>
+  <meta name="description" content="Kids days, youth events and sound system hire in Phuthaditjhaba. See prices, check free dates and book online.">
+  <link rel="canonical" href="https://jttevents.netlify.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="JTT Events | Events and sound hire in Phuthaditjhaba">
+  <meta property="og:description" content="Kids days, youth events and sound system hire in Phuthaditjhaba. See prices, check free dates and book online.">
+  <meta property="og:url" content="https://jttevents.netlify.app/">
+  <meta property="og:image" content="https://jttevents.netlify.app/images/web/share.jpg">
+  <meta name="theme-color" content="#170e36">
+  <link rel="icon" href="images/web/favicon.png">
+  <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"LocalBusiness","name":"JTT Events","url":"https://jttevents.netlify.app/","image":"https://jttevents.netlify.app/images/web/share.jpg","telephone":"+27764710323","email":"jtt.eventsgroup@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Mandela Park","addressLocality":"Phuthaditjhaba","postalCode":"9866","addressCountry":"ZA"},"sameAs":["https://www.facebook.com/jttevents/"]}
+  </script>
+  <script src="js/site.js" defer></script>
 </head>
-<body class="bg-white text-gray-800 font-sans">
-
-<header class="bg-slate-700 text-white shadow-md sticky top-0 z-50">
-  <div class="container mx-auto px-4 flex justify-between items-center py-4">
-    <a href="index.html" class="block max-w-5 md:max-w-5">
-      <img src="images/JTT-Logo.png" alt="JTT Events Logo" class="h-auto w-full object-contain" />
-    </a>
-
-    <button id="menu-button" class="md:hidden focus:outline-none">
-      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"
-           viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-        <path stroke-linecap="round" stroke-linejoin="round"
-              d="M4 6h16M4 12h16M4 18h16"></path>
-      </svg>
-    </button>
-
-    <nav id="nav-menu" class="hidden md:flex space-y-2 md:space-y-0 md:space-x-4 flex-col md:flex-row absolute md:static top-full left-0 w-full md:w-auto bg-slate-700 md:bg-transparent text-center md:text-left p-4 md:p-0 z-40">
-      <a href="index.html" class="block py-2 md:py-0 hover:underline">Home</a>
-      <a href="gallery.html" class="block py-2 md:py-0 hover:underline">Gallery</a>
-      <a href="services.html" class="block py-2 md:py-0 hover:underline">Services</a>
-      <a href="contact.html" class="block py-2 md:py-0 hover:underline">Contact</a>
-    </nav>
-  </div>
-</header>
-
-<section class="relative bg-[url('images/hero-bg.jpg')] bg-cover bg-center min-h-screen flex items-center justify-center text-center px-4">
-  <div class="absolute inset-0 bg-black opacity-50"></div>
-  <div class="relative z-10 text-white animate-fade-in">
-    <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-4 drop-shadow-lg">Make Every Event Unforgettable</h2>
-    <p class="text-lg sm:text-xl md:text-2xl mb-6">Seasonal Youth & Kids Events + Pro Sound System Hire</p>
-    <div class="flex flex-wrap justify-center gap-4">
-      <a href="services.html" class="bg-blue-900 hover:bg-blue-700 text-white py-3 px-6 md:px-8 rounded-lg shadow-md transition">Explore Services</a>
-      <a href="sound-booking.html" class="bg-white text-blue-600 hover:bg-gray-100 py-3 px-6 md:px-8 rounded-lg shadow-md transition">Book Now</a>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="images/web/logo.webp" width="87" height="120" alt="">JTT Events</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn" href="sound-booking.html">Book sound</a>
+      </nav>
     </div>
-  </div>
-</section>
-
-<section id="events" class="py-16 bg-white px-4">
-  <h3 class="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-12">Upcoming Events</h3>
-  <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-  
-    <div class="bg-gray-100 rounded-lg overflow-hidden shadow-lg">
-      <img src="images/TBC.jpg" alt="Kids Spring Party" class="w-full h-64 object-cover">
-      <div class="p-6">
-        <h4 class="text-xl font-bold mb-2">Kids Summer Fun Day</h4>
-        <p class="text-gray-600 mb-4">Date: TO BE CONFIRMED · Location: TO BE CONFIRMED</p>
-        <p class="text-sm text-gray-700">Bring your kids for a day of games, snacks, music and laughter!</p>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <img src="images/web/crowd-night.webp" width="1599" height="1200" alt="Large crowd at a JTT Events night event" fetchpriority="high">
+      <div class="wrap">
+        <h1>We throw events.<br>We hire out the sound.</h1>
+        <p>Kids days, youth events and sound system hire in Phuthaditjhaba.</p>
+        <div class="actions">
+          <a class="btn bright" href="sound-booking.html">Get a sound hire price</a>
+          <a class="btn ghost" href="gallery.html">See past events</a>
+        </div>
       </div>
-    </div>
-
-    <div class="bg-gray-100 rounded-lg overflow-hidden shadow-lg">
-      <img src="images/TBC.jpg" alt="Youth Bash" class="w-full h-64 object-cover">
-      <div class="p-6">
-        <h4 class="text-xl font-bold mb-2">New Years Event - 31 Shooters</h4>
-        <p class="text-gray-600 mb-4">Date: 31 December 2025 · Location: Mandela Park</p>
-        <p class="text-sm text-gray-700">Live DJs, games, and performances — don't miss the biggest bash of the year!</p>
+    </section>
+    <section class="section" id="events">
+      <div class="wrap">
+        <h2>Upcoming events</h2>
+        <ul class="events" id="events-list" hidden></ul>
+        <p class="note">New dates go up on <a href="https://www.facebook.com/jttevents/" target="_blank" rel="noopener">our Facebook page</a> too.</p>
       </div>
+    </section>
+    <section class="section tint">
+      <div class="wrap split">
+        <img src="images/web/sound-tent.webp" width="1200" height="898" alt="JTT Events speakers and DJ table set up under a marquee" loading="lazy">
+        <div>
+          <h2>Sound hire from R100 an hour</h2>
+        <table class="rates">
+          <thead><tr><th scope="col">Per hour</th><th scope="col">Day<br><span class="nb">06:00 to</span> <span class="nb">18:00</span></th><th scope="col">Night<br><span class="nb">18:00 to</span> <span class="nb">06:00</span></th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Private<small>Weddings, parties, family gatherings, unveilings</small></th><td>R100</td><td>R150</td></tr>
+            <tr><th scope="row">Event<small>Music, church, political and corporate</small></th><td>R150</td><td>R200</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Transport is R150. It is free when the hire comes to R1000 or more.</p>
+          <div class="actions"><a class="btn" href="sound-booking.html">Check your date and price</a></div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="wrap">
+        <div class="split">
+          <img src="images/web/colour-fest-group.webp" width="960" height="720" alt="Group covered in colour powder at the Kids Colour Fest Fun Day" loading="lazy">
+          <div>
+            <h2>Kids events</h2>
+            <p>Birthday parties and school holiday programmes with jumping castles, candy tables and games.</p>
+          </div>
+        </div>
+        <div class="split flip">
+          <img src="images/web/crowd-wave.webp" width="1100" height="826" alt="Woman waving and smiling in the crowd at a youth event" loading="lazy">
+          <div>
+            <h2>Youth events</h2>
+            <p>Street bashes, youth revival nights and school gigs, with sound, lighting and DJs included.</p>
+            <div class="actions"><a class="btn ghost" href="services.html">See all services</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="cta section">
+      <div class="wrap">
+        <h2>Planning something?</h2>
+        <div class="actions">
+          <a class="btn bright" href="https://wa.me/27764710323" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          <a class="btn ghost" href="contact.html">Contact details</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <div class="cols">
+        <div><strong>JTT Events</strong><p>Mandela Park, Phuthaditjhaba, 9866</p></div>
+        <ul>
+          <li><a href="tel:+27764710323">076 471 0323</a></li>
+          <li><a href="tel:+27614707696">061 470 7696</a></li>
+          <li><a href="mailto:jtt.eventsgroup@gmail.com">jtt.eventsgroup@gmail.com</a></li>
+        </ul>
+        <ul>
+          <li><a href="https://wa.me/27764710323" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="https://www.facebook.com/jttevents/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="sound-booking.html">Book sound</a></li>
+        </ul>
+      </div>
+      <p class="small">&copy; <span id="year">2026</span> JTT Events</p>
     </div>
-  </div>
-</section>
-
-<section class="bg-blue-900 text-white py-12 text-center px-4">
-  <h3 class="text-2xl sm:text-3xl md:text-4xl font-bold mb-4">Let’s Make Your Next Event Epic</h3>
-  <p class="mb-6 text-base sm:text-lg">Affordable rates, professional equipment, unforgettable experiences.</p>
-  <a href="contact.html" class="bg-white text-blue-600 font-bold py-3 px-6 rounded-lg shadow hover:bg-gray-200 transition">Contact Us Now</a>
-</section>
-
-<footer id="contact" class="bg-gray-900 text-white py-8 text-center px-4">
-  <p class="text-lg font-semibold mb-2">JTT Events</p>
-  <p class="mb-1"><a href="mailto:info@jttevents.co.za" class="hover:underline">jtt.eventsgroup@gmail.com</a></p>
-  <p class="mb-1"><a href="tel:+27764710323" class="hover:underline">076 471 0323 / 061 470 7696</a></p>
-  <div class="mb-4 space-x-4">
-    <a href="index.html" class="hover:underline">Home</a>
-    <a href="gallery.html" class="hover:underline">Gallery</a>
-    <a href="services.html" class="hover:underline">Services</a>
-    <a href="contact.html" class="hover:underline">Contact</a>
-  </div>
-  <p class="text-sm">&copy; <span id="year"></span> JTT Events. All rights reserved.</p>
-</footer>
-
-<script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-  const menuButton = document.getElementById("menu-button");
-  const navMenu = document.getElementById("nav-menu");
-
-  menuButton.addEventListener("click", () => {
-    navMenu.classList.toggle("hidden");
-  });
-</script>
-
+  </footer>
 </body>
 </html>
