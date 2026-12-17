@@ -8,9 +8,15 @@
     },
     {
       "title": "31 Shooters 2027",
-      "date": "",
-      "location": "",
+      "date": "2027-12-31",
+      "location": "Mandela Park",
       "description": "Our New Year's event is back in 2027 with live DJs, games and performances."
+    },
+    {
+      "date": "2027-06-19",
+      "title": "Winter Shutdown",
+      "location": "Mandela Park",
+      "description": "Winder Shutdown Event"
     }
   ]
 }
